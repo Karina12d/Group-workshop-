@@ -1,17 +1,17 @@
 # Group Workshop – Mini Apps
 
-Proyecto en **React + Vite + Tailwind**. Login simulado y "navegación" con renderizado condicional (sin React Navigation).
+Project built with **React + Vite + Tailwind**. Simulated login and "navigation" using conditional rendering (no React Navigation).
 
-## Pantallas
-- **Login** – usuario/contraseña hardcodeados: `admin` / `1234`
-- **Menú** – Suma, Calculadora, API, Formulario
-- **Suma** – suma de dos números
-- **Calculadora** – `src/pages/Calculator.jsx` (pendiente de integrar)
-- **API** – búsqueda con debounce + tarjetas + modal de detalle (Rick and Morty API)
-- **Formulario** – React Hook Form + Zod (radio, select, checkbox, textarea, submit)
+## Screens
+- **Login** – hardcoded username/password: admin / 1234
+- **Menu** – Sum, Calculator, API, Form
+- **Sum** – adds two numbers
+- **Calculator** – `src/pages/Calculator.jsx`
+- **API** – debounced search + cards + detail modal (Rick and Morty API)
+- **Form** – React Hook Form + Zod (radio, select, checkbox, textarea, submit)
 
-## Estructura de \
-## Cómo correrlo
+## Structure of \
+## How to run it
 ```bash
 npm install
 npm run dev
