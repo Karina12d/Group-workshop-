@@ -1,4 +1,4 @@
-// Modal con el detalle de un personaje
+// Modal with the details of a character
 export default function CharacterModal({ item, onClose }) {
   return (
     <div onClick={onClose} className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4">
@@ -14,10 +14,10 @@ export default function CharacterModal({ item, onClose }) {
           </div>
         </div>
         <ul className="mt-4 space-y-1 text-sm text-slate-700">
-          <li><b>Estado:</b> {item.status}</li>
-          <li><b>Origen:</b> {item.origin?.name}</li>
-          <li><b>Ubicación:</b> {item.location?.name}</li>
-          <li><b>Episodios:</b> {item.episode?.length}</li>
+          <li><b>Status:</b> {item.status}</li>
+          <li><b>Origin:</b> {item.origin?.name}</li>
+          <li><b>Location:</b> {item.location?.name}</li>
+          <li><b>Episodes:</b> {item.episode?.length}</li>
         </ul>
       </div>
     </div>

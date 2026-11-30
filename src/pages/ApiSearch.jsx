@@ -11,9 +11,9 @@ export default function ApiSearch({ onBack }) {
   const [items, setItems] = useState([])
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
-  const [selected, setSelected] = useState(null) // personaje del modal
+  const [selected, setSelected] = useState(null) // character shown in the modal
 
-  // Solo se llama a la API cuando cambia el valor "debounced"
+  // The API is only called when the debounced value changes
   useEffect(() => {
     const controller = new AbortController()
     setLoading(true)
@@ -30,20 +30,20 @@ export default function ApiSearch({ onBack }) {
   }, [debouncedQuery])
 
   return (
-    <Screen title="Búsqueda en API" onBack={onBack}>
+    <Screen title="API Search" onBack={onBack}>
       <div className="relative mb-6">
         <input
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Buscar personaje (debounce 500 ms)..."
+          placeholder="Search character (500 ms debounce)..."
           className="w-full rounded-xl border border-slate-300 bg-white py-3 pl-4 pr-10 outline-none focus:ring-2 focus:ring-indigo-400"
         />
         <span className="absolute right-3 top-1/2 -translate-y-1/2">🔍</span>
       </div>
 
-      {loading && <p className="text-slate-500">Cargando...</p>}
+      {loading && <p className="text-slate-500">Loading...</p>}
       {error && <p className="text-red-600">{error}</p>}
-      {!loading && !error && items.length === 0 && <p className="text-slate-500">Sin resultados.</p>}
+      {!loading && !error && items.length === 0 && <p className="text-slate-500">No results.</p>}
 
       <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4">
         {items.map((item) => (

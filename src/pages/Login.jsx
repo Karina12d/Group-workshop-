@@ -13,14 +13,14 @@ export default function Login({ onLogin }) {
       setError('')
       onLogin(username)
     } else {
-      setError('Usuario o contraseña incorrectos')
+      setError('Incorrect username or password')
     }
   }
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-indigo-500 to-purple-600 p-4">
       <form onSubmit={handleSubmit} className="w-full max-w-sm space-y-4 rounded-2xl bg-white p-8 shadow-xl">
-        <h1 className="text-center text-2xl font-bold text-slate-800">Iniciar sesión</h1>
+        <h1 className="text-center text-2xl font-bold text-slate-800">Log in</h1>
 
         <div>
           <label className="mb-1 block text-sm font-medium text-slate-600">Username</label>
@@ -33,7 +33,7 @@ export default function Login({ onLogin }) {
         </div>
 
         <div>
-          <label className="mb-1 block text-sm font-medium text-slate-600">Pass</label>
+          <label className="mb-1 block text-sm font-medium text-slate-600">Password</label>
           <input
             type="password"
             value={password}
@@ -46,9 +46,9 @@ export default function Login({ onLogin }) {
         {error && <p className="text-sm text-red-600">{error}</p>}
 
         <button className="w-full rounded-lg bg-indigo-600 py-2 font-semibold text-white hover:bg-indigo-700">
-          Ingresar
+          Log in
         </button>
-        <p className="text-center text-xs text-slate-400">Prueba: admin / 1234</p>
+        <p className="text-center text-xs text-slate-400">Test: admin / 1234</p>
       </form>
     </div>
   )
