@@ -1,2 +1,2 @@
-// Suma dos valores numéricos (acepta strings de inputs)
-export const sumar = (a, b) => Number(a) + Number(b)
+// Adds two numeric values (accepts strings from inputs)
+export const sum = (a, b) => Number(a) + Number(b)

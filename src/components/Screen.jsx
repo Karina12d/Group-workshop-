@@ -1,4 +1,4 @@
-// Contenedor común: título + botón "Volver"
+// Shared layout: title + "Back" button
 export default function Screen({ title, onBack, children }) {
   return (
     <div className="mx-auto max-w-3xl p-6">
@@ -7,7 +7,7 @@ export default function Screen({ title, onBack, children }) {
           onClick={onBack}
           className="rounded-lg bg-white px-3 py-1.5 text-sm font-medium text-slate-700 shadow-sm ring-1 ring-slate-200 hover:bg-slate-50"
         >
-          ← Volver
+          ← Back
         </button>
         <h1 className="text-2xl font-bold text-slate-800">{title}</h1>
       </div>
