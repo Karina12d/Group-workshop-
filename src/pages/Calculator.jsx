@@ -1,12 +1,12 @@
 import Screen from '../components/Screen'
 
-// 👉 Esta pantalla la desarrolla mi compañera.
-// Recibe la prop `onBack` para regresar al menú.
+// 👉 This screen is being built by my teammate.
+// Receives the `onBack` prop to return to the menu.
 export default function Calculator({ onBack }) {
   return (
-    <Screen title="Calculadora" onBack={onBack}>
+    <Screen title="Calculator" onBack={onBack}>
       <div className="rounded-2xl border-2 border-dashed border-slate-300 bg-white p-10 text-center text-slate-500">
-        Aquí va la calculadora (pendiente de merge).
+        The calculator goes here (pending merge).
       </div>
     </Screen>
   )

@@ -4,9 +4,9 @@ export default function Menu({ user, onSelect, onLogout }) {
   return (
     <div className="mx-auto max-w-3xl p-6">
       <div className="mb-8 flex items-center justify-between">
-        <h1 className="text-2xl font-bold text-slate-800">Hola, {user} 👋</h1>
+        <h1 className="text-2xl font-bold text-slate-800">Hello, {user} 👋</h1>
         <button onClick={onLogout} className="text-sm font-medium text-red-600 hover:underline">
-          Cerrar sesión
+          Log out
         </button>
       </div>
 

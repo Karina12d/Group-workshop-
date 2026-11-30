@@ -6,7 +6,7 @@ import Calculator from './pages/Calculator'
 import ApiSearch from './pages/ApiSearch'
 import FormScreen from './pages/FormScreen'
 
-// Sin React Navigation: la "navegación" es un estado + renderizado condicional.
+// No React Navigation: "navigation" is just state + conditional rendering.
 export default function App() {
   const [user, setUser] = useState(null)
   const [screen, setScreen] = useState('menu')

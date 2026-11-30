@@ -1,6 +1,6 @@
-// Configuración general de la app
+// General app configuration
 export const API_URL = 'https://rickandmortyapi.com/api/character/'
 export const DEBOUNCE_DELAY = 500
 
-// Credenciales simuladas del login (solo para la práctica)
+// Mock login credentials (for practice only)
 export const AUTH_USER = { username: 'admin', password: '1234' }
