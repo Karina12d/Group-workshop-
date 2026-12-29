@@ -24,7 +24,10 @@ export default function ApiSearch({ onBack }) {
       .catch((err) => {
         if (err.name !== 'AbortError') setError(err.message)
       })
-      .finally(() => setLoading(false))
+      .finally(() => {
+        // a cancelled request must not hide the loading state of the new one
+        if (!controller.signal.aborted) setLoading(false)
+      })
 
     return () => controller.abort()
   }, [debouncedQuery])
