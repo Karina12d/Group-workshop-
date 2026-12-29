@@ -31,3 +31,10 @@ npm install
 npm run dev
 npm test   # calculator unit tests
 ```
+
+## Members
+- Quiros Daniel
+- Morales Karina
+- Calero Cristofer
+- Flores Alejandro
+- Mancero Juan
